@@ -9,5 +9,4 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 
 public class Modmain {
-    string ns
 }
